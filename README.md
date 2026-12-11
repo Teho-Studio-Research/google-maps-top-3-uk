@@ -110,12 +110,11 @@ Reach is the mean of the per-business shares within a trade. Confidence interval
 
 This file is the complete data behind Tables 1 and 2. The raw search results are not shared: they name businesses, and redistribution of the provider's raw data is not covered by its terms.
 
-## 8. Ethics, funding and competing interests
+## 8. Competing interests, funding and ethics
 
-- **Ethics:** no human participants were involved. The data describe business listings that Google shows to anyone.
-- **Funding:** no external funding. The searches cost USD 8.25 and were paid by Teho Studio.
 - **Competing interests:** Teho Studio optimises Google Business Profiles and builds websites for a living.
-- **Contributions and tools:** Jonas Przysucha designed the study, collected the data and wrote the report. Collection and analysis code were written with an AI coding assistant (Claude, Anthropic); every figure was checked against the stored raw data.
+- **Funding:** none from outside Teho Studio.
+- **Ethics:** no human participants; no personal data is published.
 
 ## 9. Versions
 
