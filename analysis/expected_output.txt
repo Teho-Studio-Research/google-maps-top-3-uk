@@ -1,0 +1,15 @@
+Data: google-maps-top-3-uk.csv, 568 businesses in 50 towns
+
+Table 1. Reach of the businesses in the top 3 at the town centre
+trade           businesses  towns  top 3 at 1.5 km   top 3 at 3 km    median points of 25
+restaurant             150     50  20 % [14 to 26]   5 % [3 to 7]                       1
+beauty_salon           150     50  11 % [7 to 15]    2 % [1 to 3]                       1
+dentist                150     50  41 % [34 to 50]   8 % [6 to 11]                      4
+plumber                118     49  35 % [29 to 41]   16 % [12 to 19]                    6
+
+Table 2. Top 3 at 3 km by number of reviews (thirds within each trade)
+trade                   fewest          middle            most
+restaurant        6 % [4 to 9]    4 % [2 to 7]    4 % [2 to 7]
+beauty_salon      0 % [0 to 0]    3 % [2 to 5]    3 % [1 to 5]
+dentist          8 % [4 to 11]   7 % [5 to 10]  10 % [7 to 13]
+plumber           4 % [1 to 8] 17 % [12 to 23] 25 % [20 to 31]
