@@ -4,6 +4,10 @@
 
 Jonas Przysucha, Teho Studio, Berlin
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25092780.svg)](https://doi.org/10.5281/zenodo.25092780)
+
+DOI for all versions: [10.5281/zenodo.25092780](https://doi.org/10.5281/zenodo.25092780) · this version (1.0.0): [10.5281/zenodo.25092781](https://doi.org/10.5281/zenodo.25092781)
+
 Study: [teho-studio.com/en/research/google-maps-top-3-reach](https://teho-studio.com/en/research/google-maps-top-3-reach) · German version: [teho-studio.de/studien/google-maps-top-3-reichweite](https://teho-studio.de/studien/google-maps-top-3-reichweite)
 
 ## Abstract
@@ -126,7 +130,7 @@ Data and documentation: [Creative Commons Attribution 4.0 International](LICENSE
 
 Please cite as:
 
-> Przysucha, J. (2026). *Spatial reach of top-3 rankings on Google Maps in 50 UK towns* (teho Research 004, Version 1.0.0) [Data set]. Teho Studio.
+> Przysucha, J. (2026). *Spatial reach of top-3 rankings on Google Maps in 50 UK towns* (teho Research 004, Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25092781
 
 Machine-readable citation: [CITATION.cff](CITATION.cff).
 
