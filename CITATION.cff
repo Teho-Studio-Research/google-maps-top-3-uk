@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Spatial reach of top-3 rankings on Google Maps in 50 UK towns"
+version: 1.0.0
+date-released: 2026-12-11
+authors:
+  - family-names: Przysucha
+    given-names: Jonas
+    affiliation: Teho Studio
+abstract: >-
+  On Thursday 26 November 2026, 13,750 Google Maps searches were run in 50 randomly drawn UK towns from 25
+  locations per town in a 5 x 5 grid with 1.5 km spacing. For the 568 businesses in the top 3 at the town
+  centre for restaurants, beauty salons, dentists or plumbers, the dataset gives the share of locations
+  1.5 km and 3 km away at which the business is still in the top 3.
+license: CC-BY-4.0
+url: "https://teho-studio.com/en/research/google-maps-top-3-reach"
+keywords:
+  - Google Maps
+  - local search
+  - local SEO
+  - Google Business Profile
+  - spatial ranking
+  - United Kingdom

@@ -1,0 +1,35 @@
+{
+  "profile": "tabular-data-package",
+  "name": "teho-research-004-google-maps-top-3-uk",
+  "title": "Spatial reach of top-3 rankings on Google Maps in 50 UK towns",
+  "description": "For 568 businesses in the Google Maps top 3 at the centre of 50 randomly drawn UK towns (restaurants, beauty salons, dentists, plumbers), the share of grid points 1.5 km and 3 km from the centre at which they are still in the top 3. Collected on Thursday 26 November 2026, 12:06 to 12:13 UK time.",
+  "version": "1.0.0",
+  "created": "2026-12-11",
+  "homepage": "https://teho-studio.com/en/research/google-maps-top-3-reach",
+  "keywords": ["Google Maps", "local search", "local SEO", "Google Business Profile", "spatial ranking", "United Kingdom"],
+  "licenses": [{ "name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/", "title": "Creative Commons Attribution 4.0" }],
+  "contributors": [{ "title": "Jonas Przysucha", "role": "author", "organization": "Teho Studio" }],
+  "sources": [{ "title": "Google Maps results retrieved through the DataForSEO Google Maps SERP API" }],
+  "resources": [
+    {
+      "name": "google-maps-top-3-uk",
+      "path": "data/google-maps-top-3-uk.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:ca8f75d75f2ef56340483513ff41bcd67582f03d3697afb5b7198642b6bc433f",
+      "schema": {
+        "fields": [
+          { "name": "town", "type": "integer", "description": "Town identifier, numbered in the order of the towns' OpenStreetMap identifiers; key not published.", "constraints": { "required": true, "minimum": 1, "maximum": 50 } },
+          { "name": "trade", "type": "string", "description": "Trade, equal to the search term.", "constraints": { "required": true, "enum": ["restaurant", "beauty_salon", "dentist", "plumber"] } },
+          { "name": "reviews", "type": "integer", "description": "Number of Google reviews shown in the centre search result; 0 also where no count was shown.", "constraints": { "required": true, "minimum": 0 } },
+          { "name": "review_group", "type": "string", "description": "Tercile of reviews within the trade.", "constraints": { "required": true, "enum": ["fewest", "middle", "most"] } },
+          { "name": "share_top3_1_5km", "type": "number", "description": "Share of the 8 grid points 1.5 km from the centre at which the business is in the top 3.", "constraints": { "required": true, "minimum": 0, "maximum": 1 } },
+          { "name": "share_top3_3km", "type": "number", "description": "Share of the 16 grid points 3 km from the centre at which the business is in the top 3.", "constraints": { "required": true, "minimum": 0, "maximum": 1 } },
+          { "name": "points_top3_of_25", "type": "integer", "description": "Number of the 25 grid points, centre included, at which the business is in the top 3.", "constraints": { "required": true, "minimum": 1, "maximum": 25 } }
+        ]
+      }
+    }
+  ]
+}
