@@ -2,7 +2,7 @@
 
 **teho Research 004 · Dataset version 1.0.0 · 11 December 2026**
 
-Jonas Przysucha, Teho Studio, Berlin
+Jonas Przysucha ([ORCID 0009-0004-1115-2082](https://orcid.org/0009-0004-1115-2082)), Teho Studio, Berlin
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25092780.svg)](https://doi.org/10.5281/zenodo.25092780)
 

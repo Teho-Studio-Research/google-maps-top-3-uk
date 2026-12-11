@@ -4,15 +4,34 @@
   "version": "1.0.0",
   "description": "<p>Local businesses commonly check their Google Maps ranking with a single search from their own premises, while Google ranks businesses relative to the searcher's location. On Thursday 26 November 2026, between 12:06 and 12:13 UK time, 13,750 Google Maps searches were run in 50 randomly drawn UK towns from 25 locations per town, arranged in a 5 x 5 grid with 1.5 km spacing. For the 568 businesses in the top 3 at the town centre for one of four trades (restaurants, beauty salons, dentists, plumbers), the dataset gives the share of locations 1.5 km and 3 km from the centre at which the business is still in the top 3. A restaurant in the top 3 at the centre is in the top 3 at 5 % [95 % CI 3 to 7] of the locations 3 km away; plumbers carry furthest, at 16 % [12 to 19].</p><p>Towns are numbered and businesses are not named. Methods, codebook, limitations and a reproduction script are included. Study: https://teho-studio.com/en/research/google-maps-top-3-reach</p>",
   "creators": [
-    { "name": "Przysucha, Jonas", "affiliation": "Teho Studio" }
+    {
+      "name": "Przysucha, Jonas",
+      "affiliation": "Teho Studio",
+      "orcid": "0009-0004-1115-2082"
+    }
   ],
   "license": "cc-by-4.0",
   "access_right": "open",
   "language": "eng",
-  "keywords": ["Google Maps", "local search", "local SEO", "Google Business Profile", "spatial ranking", "United Kingdom"],
+  "keywords": [
+    "Google Maps",
+    "local search",
+    "local SEO",
+    "Google Business Profile",
+    "spatial ranking",
+    "United Kingdom"
+  ],
   "notes": "Competing interests: Teho Studio optimises Google Business Profiles and builds websites for a living. No external funding.",
   "related_identifiers": [
-    { "identifier": "https://teho-studio.com/en/research/google-maps-top-3-reach", "relation": "isSupplementTo", "resource_type": "publication-article" },
-    { "identifier": "https://teho-studio.de/studien/google-maps-top-3-reichweite", "relation": "isSupplementTo", "resource_type": "publication-article" }
+    {
+      "identifier": "https://teho-studio.com/en/research/google-maps-top-3-reach",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://teho-studio.de/studien/google-maps-top-3-reichweite",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article"
+    }
   ]
 }
